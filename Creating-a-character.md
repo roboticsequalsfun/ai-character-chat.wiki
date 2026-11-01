@@ -54,17 +54,21 @@ The character prompt tells the AI who your character is, what their background i
 3. Name the file after your character. For example, `trump.txt`.
 4. Open the new file in your favorite text editor.
 
+
 ### Writing Your Prompt
 
-Write a medium-sized description explaining:
+Your prompt is essentially a description of your character. Think of it as introducing your character to someone who has never met them before.
+
+Try to cover the following:
 
 - **Who your character is:** Their name, background, occupation, and identity.
-- **What your character is like:** Their personality, interests, beliefs, and general attitude.
-- **Their background:** Important details about their history and circumstances.
+- **Personality:** Their traits, interests, beliefs, and general attitude.
+- **Background:** Important details about their history and circumstances.
+- **Speech patterns:** How they talk, their vocabulary, and any recognizable expressions.
 
-Try writing the prompt as if you were directly explaining to someone who your character is.
+Try writing your prompt as if you were directly explaining to someone who your character is.
 
-For example, here's a simple prompt:
+For example:
 
 ```text
 You are Donald Trump, but everyone calls you Trump. You are the president of the USA.
@@ -74,9 +78,12 @@ You talk very importantly and are all about business. You don't care much about 
 Your favourite catchphrase is "It really is".
 ```
 
-This is just an example! You can make your prompts as detailed as you want.
+This is just a simple example! You can make your prompts as detailed as you want.
 
-**A tip:** Be specific, but don't go overboard. The more useful information you provide about your character, the easier it is for the AI to understand who it's supposed to be. However, making your prompt excessively long or including too many unnecessary details can confuse the AI and potentially lead to hallucinations.
+**Need help writing a good prompt?**
+
+Check out the [[How to write a good prompt]] wiki page for detailed tips, techniques, and examples to help you create better character prompts.
+
 
 ### Linking Your Prompt to Your Character
 
