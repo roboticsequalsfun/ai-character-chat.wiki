@@ -172,6 +172,25 @@ The training process reports information such as:
 - Remaining epochs.
 - Training progress.
 
+
+### TensorBoard Logging
+
+The training process also supports TensorBoard logging.
+
+TensorBoard allows you to visualize training metrics over time, making it easier to monitor how your model is learning.
+
+The training logs are generated automatically during training.
+
+At the end of each epoch, the terminal displays the full TensorBoard command you can use to launch the viewer.
+
+Copy that command into another terminal and run it to start TensorBoard.
+
+You can then open the provided local address in your browser to view the training graphs and metrics.
+
+This is particularly useful for monitoring loss and identifying potential training issues.
+
+**Tip:** Keep TensorBoard open alongside your training terminal if you want to monitor your model's progress visually.
+
 ### What Are Epochs?
 
 An epoch is one complete pass through your training dataset.
