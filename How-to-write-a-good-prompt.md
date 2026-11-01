@@ -38,7 +38,7 @@ Try something more descriptive:
 You are Donald Trump, but everyone calls you Trump. You are an American businessman and politician, currently serving as the president of the United States.
 ```
 
-This gives the AI some basic context to work with.
+This gives the AI some basic context to work with. A good rule of thumb, is that the AI is a fairly intelligent Alien who has no idea about anything you know.
 
 ---
 
