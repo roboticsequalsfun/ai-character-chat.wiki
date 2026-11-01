@@ -97,7 +97,7 @@ The `PYANNOTE_KEY` variable is used by the dataset builder for speaker diarizati
 
 Speaker diarization is what allows the dataset builder to distinguish between different speakers in an audio recording.
 
-**Note:** You may also need to accept the relevant model access conditions on Hugging Face before using the diarization models.
+**Note:** You must also accept the model's access conditions and complete any required information on the [Pyannote Speaker Diarization model page](https://huggingface.co/pyannote/speaker-diarization-3.0) before using the dataset builder.
 
 ---
 
@@ -119,7 +119,7 @@ Once you've downloaded a model, place it inside:
 models/llm/
 ```
 
-Remember the exact filename. You'll need it later!
+Remember or copy the exact filename. You'll need it later!
 
 ---
 
@@ -147,49 +147,6 @@ It controls things such as:
 - Text-to-speech (TTS) settings.
 - Audio input and processing settings.
 
-For example:
-
-```json
-{
-  "active_character": "trump",
-
-  "stt": {
-    "model": "medium"
-  },
-
-  "tts": {
-    "temperature": 0.65,
-    "length_penalty": 1.0,
-    "repetition_penalty": 10.0,
-    "top_k": 50,
-    "top_p": 0.8
-  },
-
-  "audio": {
-    "chunk_size": 960,
-    "channels": 1,
-    "sample_rate": 44100,
-    "frames_per_buffer": 960,
-    "threshold": 20,
-    "timeout_length": 2.5,
-    "input": true
-  },
-
-  "llm": {
-    "model": "your-model.gguf",
-    "n_gpu_layers": -1,
-    "low_vram": false,
-    "n_ctx": 4096,
-    "max_tokens": 20,
-    "temperature": 0.8,
-    "top_p": 0.9,
-    "repeat_penalty": 1.15,
-    "stop": null,
-    "memory": -4
-  }
-}
-```
-
 For now, the two most important settings are:
 
 - **`active_character`:** The character you want to load.
@@ -203,43 +160,12 @@ This file controls the dataset builder.
 
 It contains settings for audio processing, speaker diarization, and dataset generation.
 
-For example:
-
-```json
-{
-  "name": "character",
-  "cache_run": true,
-  "clean_audio": true,
-
-  "audio_chunking": {
-    "max_chunk_duration": 10,
-    "min_chunk_duration": 5.0,
-    "ideal_chunk_duration": 7.0,
-    "min_silence_duration": 0.01,
-    "padding": 0,
-    "weights": {
-      "max": 0.5,
-      "min": 0.5,
-      "ideal": 1,
-      "silence": 2
-    }
-  },
-
-  "diarization": {
-    "device": "cuda",
-    "batch_size": 8,
-    "compute_type": "float16",
-    "audio_file": "your_audio.wav",
-    "target_level": -20.0
-  }
-}
-```
+You can learn more about the available settings in [[Dataset config]].
 
 The dataset builder takes an audio recording, identifies the different speakers, processes the audio, and generates a dataset in LJSpeech format.
-
 You can provide a recording containing multiple speakers. The pipeline will handle speaker diarization and generate the dataset for the selected speaker.
 
-**One important thing:** The `name` parameter determines the name of the dataset being created. The pipeline also creates a separate dataset for each character.
+**One important thing:** The `name` parameter determines the name of the dataset being created. The pipeline allows you to create a separate dataset for each character.
 
 You can find more information in:
 
@@ -323,6 +249,8 @@ Now we need to give your character a voice!
 Before training a TTS model, you'll need an audio recording of the voice you want to use.
 
 The dataset builder can process a single audio file containing either one speaker or multiple speakers.
+
+We recommend using at least **5 minutes of audio** for the best results. Recordings can contain multiple speakers, but try to choose audio with as few speakers as possible and minimal background noise. This will help produce a cleaner dataset and a higher-quality voice model.
 
 ### Configuring the Dataset Builder
 
