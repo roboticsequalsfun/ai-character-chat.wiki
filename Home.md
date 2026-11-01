@@ -17,6 +17,7 @@ Welcome to the ai-character-chat wiki! This guide covers everything from creatin
 * Project
   - [[Project structure]]
   - [[Interactive chat breakdown]]
+  - [[Training breakdown]]
   - [[Shared breakdown]]
   - [[Dataset builder breakdown]]
   - [[How to help]]
