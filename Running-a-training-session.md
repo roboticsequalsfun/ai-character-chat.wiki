@@ -160,7 +160,7 @@ Once everything has been downloaded, the training process will begin.
 
 ---
 
-## 4. Understanding your training output
+## 4. Keep track of training
 
 The training process automatically generates TensorBoard logs, allowing you to visualize training metrics.
 
@@ -235,8 +235,6 @@ These are loss measurements produced by XTTS.
 Generally, lower loss is desirable, but don't assume that the lowest loss automatically produces the best-sounding voice.
 
 Use TensorBoard to monitor the metrics over time, and remember to listen to your finished model to judge its actual quality.
-```
-
 ---
 
 ## 5. Stopping Training
