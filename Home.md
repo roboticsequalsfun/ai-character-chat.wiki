@@ -6,17 +6,17 @@ Welcome to the ai-character-chat wiki! This guide covers everything from creatin
   - [[How to choose the right Llama GGUF model]]
 
 * Training a model
-- [[Creating a dataset]]
-- [[Running a training session]]
+  - [[Creating a dataset]]
+  - [[Running a training session]]
 
 * Config settings
-- [[Dataset]]
-- [[Training]]
-- [[Runtime]]
+  - [[Dataset]]
+  - [[Training]]
+  - [[Runtime]]
 
 * Project
-- [[Project Structure]]
-- [[Interactive Chat Breakdown]]
-- [[Shared breakdown]]
-- [[Dataset Builder Breakdown]]
-- [[How to help]]
+  - [[Project structure]]
+  - [[Interactive chat breakdown]]
+  - [[Shared breakdown]]
+  - [[Dataset builder breakdown]]
+  - [[How to help]]
