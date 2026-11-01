@@ -14,6 +14,7 @@ Before getting started, make sure you have:
 - **Windows 10/11**
 - **An NVIDIA GPU** (CPU support is planned for the future.)
 - **[uv](https://docs.astral.sh/uv/)** (version `0.13.x` or newer)
+- **[FFmpeg](https://ffmpeg.org/)** (Required for audio processing through PyDub.)
 - **A [Hugging Face account](https://huggingface.co/join)**
 - **An LLM GGUF model** (we'll download this later.)
 - **An audio recording** of the voice you want to use for your character.
@@ -35,6 +36,23 @@ If you haven't installed it already, open PowerShell and run:
 ```powershell
 powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 ```
+
+### Installing FFmpeg
+
+AI Character Chat uses [PyDub](https://github.com/jiaaro/pydub) for audio processing. PyDub requires FFmpeg to handle audio files, so you'll need to install it before using the dataset builder.
+
+1. Download FFmpeg from the [official FFmpeg website](https://ffmpeg.org/download.html).
+2. Follow the Windows installation instructions.
+3. Make sure FFmpeg's `bin` directory is added to your Windows `PATH` environment variable.
+4. Open a **new terminal** and run:
+
+   ```powershell
+   ffmpeg -version
+   ```
+
+If FFmpeg is installed correctly, you should see its version information.
+
+**Important:** Make sure FFmpeg is accessible from your terminal before continuing. Without it, the dataset builder may not be able to process your audio recordings.
 
 ### Cloning the Repository
 
