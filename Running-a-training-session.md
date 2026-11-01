@@ -24,7 +24,7 @@ Before starting training, make sure you have:
 
 **Important:** Training currently requires an NVIDIA GPU. CPU support has not been implemented yet.
 
-We recommend having at least **10 minutes of audio** for your training dataset.
+We recommend having at least **5 minutes of audio** (though **10 minutes is ideal**), for your training dataset.
 
 If you haven't created a dataset yet, check out [[Creating a dataset]].
 
