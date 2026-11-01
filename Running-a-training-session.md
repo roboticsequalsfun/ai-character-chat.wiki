@@ -160,7 +160,7 @@ Once everything has been downloaded, the training process will begin.
 
 ---
 
-### TensorBoard Logging
+## .4 Understanding your training output
 
 The training process automatically generates TensorBoard logs, allowing you to visualize training metrics.
 
