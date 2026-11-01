@@ -9,6 +9,12 @@ Whether you're a beginner just getting started or someone interested in understa
 
 ---
 
+## Getting Started
+
+New to AI Character Chat? Start here!
+
+- [[Getting started]] - A step-by-step guide to getting the project up and running. Recommended for all new users!
+
 ## Character Creation
 
 Everything you need to create and customize your own AI characters.
