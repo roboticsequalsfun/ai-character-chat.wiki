@@ -228,6 +228,6 @@ Before finishing your character prompt, ask yourself:
 
 Most importantly, **experiment!**
 
-You probably won't get your character perfect on the first try. Test it out, have some conversations, see what feels wrong, and adjust the prompt accordingly.
+You probably won't get your character perfect on the first try. Test it out, have some conversations, see what feels wrong, and adjust the prompt accordingly. For information on how to test, check out [[Testing]]
 
 Happy character creating!
