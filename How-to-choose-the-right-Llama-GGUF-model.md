@@ -257,6 +257,8 @@ I'd recommend:
 4. Try a different quantization if memory or speed is an issue.
 5. Experiment with larger models only if you have enough resources.
 
+You can also use the [[Testing]] guide to learn how to test individual modules of the project. This can help you identify performance issues and determine whether a problem is caused by the LLM or another component.
+
 Pay particular attention to how quickly the model generates responses.
 
 A model that produces slightly less sophisticated answers but responds almost immediately might provide a much better experience.
