@@ -160,9 +160,9 @@ Once everything has been downloaded, the training process will begin.
 
 ---
 
-## 4. Keep track of training
+## 4. Monitoring Training
 
-The training process automatically generates TensorBoard logs, allowing you to visualize training metrics.
+The training process automatically generates TensorBoard logs, allowing you to visualize training metrics. You don't need to use TensorBoard, but it is recomended.
 
 When training initializes, you'll see a line similar to this:
 
@@ -235,6 +235,36 @@ These are loss measurements produced by XTTS.
 Generally, lower loss is desirable, but don't assume that the lowest loss automatically produces the best-sounding voice.
 
 Use TensorBoard to monitor the metrics over time, and remember to listen to your finished model to judge its actual quality.
+
+### Listening to Test Audio
+
+One of the most useful features of TensorBoard is the ability to listen to generated test audio.
+
+During training, XTTS periodically generates audio samples so you can hear how your model is progressing.
+
+To find them:
+
+1. Open TensorBoard using the URL provided in your terminal.
+2. Look through the available TensorBoard tabs for the **Audio** section (depending on the TensorBoard version and logging layout, audio may appear under another dashboard).
+3. Find the generated test audio samples.
+4. Click the audio player to listen to a sample.
+
+You can listen to these samples throughout training to get an idea of how your voice model is developing.
+
+**What should you listen for?**
+
+- **Voice similarity:** Does the generated voice sound like your intended speaker?
+- **Pronunciation:** Are words being pronounced correctly?
+- **Clarity:** Is the speech understandable, or does it sound distorted?
+- **Consistency:** Does the voice sound reasonably consistent between samples?
+- **Artifacts:** Listen for strange noises, repeated sounds, or unnatural speech.
+
+Don't expect the first samples to sound perfect. The model needs time to learn.
+
+**My recommendation:** Listen to the test audio every so often during training. This is much more useful than relying on loss values alone. A lower loss doesn't necessarily mean a better-sounding voice.
+
+You can use these samples to help decide whether your model is improving or whether something might be going wrong.
+
 ---
 
 ## 5. Stopping Training
