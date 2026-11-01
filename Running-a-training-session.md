@@ -24,7 +24,7 @@ Before starting training, make sure you have:
 
 **Important:** Training currently requires an NVIDIA GPU. CPU support has not been implemented yet.
 
-We recommend having at least **5 minutes of audio** (though **10 minutes is ideal**), for your training dataset.
+I recommend having at least **5 minutes of audio** (though **10 minutes is ideal**), for your training dataset.
 
 If you haven't created a dataset yet, check out [[Creating a dataset]].
 
@@ -160,64 +160,82 @@ Once everything has been downloaded, the training process will begin.
 
 ---
 
-## 4. Understanding the Training Output
-
-While training is running, you'll see information displayed in your terminal.
-
-The training process reports information such as:
-
-- Current epoch.
-- Training steps.
-- Loss values.
-- Remaining epochs.
-- Training progress.
-
-
 ### TensorBoard Logging
 
-The training process also supports TensorBoard logging.
+The training process automatically generates TensorBoard logs, allowing you to visualize training metrics.
 
-TensorBoard allows you to visualize training metrics over time, making it easier to monitor how your model is learning.
+When training initializes, you'll see a line similar to this:
 
-The training logs are generated automatically during training.
+```text
+> Start Tensorboard: tensorboard --logdir=C:\...\models\tts\character_voice\...
+```
 
-At the end of each epoch, the terminal displays the full TensorBoard command you can use to launch the viewer.
+This is the command you need to launch TensorBoard.
 
-Copy that command into another terminal and run it to start TensorBoard.
+1. Copy the entire command displayed after `Start Tensorboard:`.
+2. Open a second terminal.
+3. Paste and execute the command.
+4. TensorBoard will start and provide a local URL.
+5. Open that URL in your browser to view your training metrics.
 
-You can then open the provided local address in your browser to view the training graphs and metrics.
+**Important:** Keep your training terminal running while using TensorBoard.
 
-This is particularly useful for monitoring loss and identifying potential training issues.
+### Understanding the Training Output
 
-**Tip:** Keep TensorBoard open alongside your training terminal if you want to monitor your model's progress visually.
+The training terminal displays several pieces of information.
 
-### What Are Epochs?
+**Training Environment**
 
-An epoch is one complete pass through your training dataset.
+At the beginning, you'll see information about your training environment, including:
 
-For example, if you've configured 50 epochs, the model will go through your dataset 50 times.
+- Backend being used (Torch).
+- Whether mixed precision is enabled.
+- Current precision.
+- GPU device and number of GPUs.
+- Available CPUs and Torch threads.
+- CUDA and cuDNN settings.
 
-The terminal will show your current progress and how many epochs remain.
+You generally don't need to change anything here.
 
-### What Is Loss?
+**Model Parameters**
 
-Loss is a measurement of how far the model's predictions are from the expected results.
+You'll also see something similar to:
 
-Generally, lower loss is desirable.
+```text
+> Model has 518442047 parameters
+```
 
-However, don't obsess over getting the lowest possible number. A low training loss doesn't automatically mean the generated voice will sound better.
+This tells you how many parameters the model contains. It isn't an indication of how well the model is training.
 
-The best way to evaluate your model is to actually listen to it.
+**Epoch Progress**
 
-### How Long Does Training Take?
+Training progress is displayed using epochs:
 
-Training duration depends on your hardware, dataset size, and number of epochs.
+```text
+> EPOCH: 0/39
+```
 
-On my RTX 4070, a 50-epoch training session takes approximately **1–2 hours**.
+This tells you which epoch is currently running and how many epochs are configured.
 
-Your results may vary depending on your hardware and dataset.
+**Evaluation and Loss**
 
-**Important:** XTTS training uses a considerable amount of GPU memory. I wouldn't recommend running other GPU-intensive applications while training.
+During evaluation, you'll see metrics similar to:
+
+```text
+> EVALUATION
+
+--> STEP: 0
+  | > loss_text_ce: 0.0243
+  | > loss_mel_ce: 4.0211
+  | > loss: 4.0455
+```
+
+These are loss measurements produced by XTTS.
+
+Generally, lower loss is desirable, but don't assume that the lowest loss automatically produces the best-sounding voice.
+
+Use TensorBoard to monitor the metrics over time, and remember to listen to your finished model to judge its actual quality.
+```
 
 ---
 
