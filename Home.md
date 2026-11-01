@@ -10,9 +10,9 @@ Welcome to the ai-character-chat wiki! This guide covers everything from creatin
   - [[Running a training session]]
 
 * Config settings
-  - [[Dataset]]
-  - [[Training]]
-  - [[Runtime]]
+  - [[Dataset config]]
+  - [[Training config]]
+  - [[Runtime config]]
 
 * Project
   - [[Project structure]]
