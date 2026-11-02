@@ -73,7 +73,6 @@ These clips are subsequently processed and used to generate the final dataset.
     "min_chunk_duration": 5.0,
     "ideal_chunk_duration": 7.0,
     "min_silence_duration": 0.01,
-    "padding": 0,
     "weights": {
         "max": 0.5,
         "min": 0.5,
@@ -164,10 +163,6 @@ For example, the default configuration gives silence a weight of `2`, while the 
 This makes silence a more influential factor when selecting split points.
 
 **Tip:** You generally shouldn't need to change these values unless you want to experiment with how the chunking algorithm selects its split points.
-
-### `padding`
-
-This setting is currently unused and can be ignored.
 
 ---
 
