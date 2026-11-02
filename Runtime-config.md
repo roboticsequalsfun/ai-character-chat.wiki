@@ -20,7 +20,7 @@ There are quite a few settings here, but don't worry! We'll go through each sect
 Specifies which character the application should load.
 
 ```json
-"active_character": "trump"
+"active_character": "character"
 ```
 
 The value should match the name of the character's JSON configuration file, without the `.json` extension.
