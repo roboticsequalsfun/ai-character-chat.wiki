@@ -67,9 +67,9 @@ Some particularly easy mistakes to make include:
 
 If you're unsure what a particular setting does, check its corresponding configuration guide:
 
-- [[Dataset config]]
-- [[Training config]]
-- [[Runtime config]]
+- [[Dataset Configuration]]
+- [[Training Configuration]]
+- [[Runtime Configuration]]
 
 ---
 
@@ -79,7 +79,7 @@ One of the most useful debugging features in AI Character Chat is the ability to
 
 Rather than running the entire application every time something goes wrong, you can test individual components to narrow down the source of the problem.
 
-For instructions on how to run these tests, see [[Testing]].
+For instructions on how to run these tests, see [[Testing Guide]].
 
 ### AI Core
 
@@ -170,7 +170,7 @@ Pay particular attention to the difference between the input audio sample rate a
 
 If audio sounds incorrect, playback fails, or a module rejects an audio file, check these settings first.
 
-See [[Runtime config]] and [[Training config]] for more information.
+See [[Runtime Configuration]] and [[Training Configuration]] for more information.
 
 ### Missing Dependencies
 
@@ -235,7 +235,7 @@ If possible, include:
 
 - **What happened:** Describe the problem you encountered.
 - **What you were doing:** Explain what you were trying to do when the problem occurred.
-- **Error messages:** Include the complete terminal output and any Python tracebacks.
+- **Error messages:** Include the complete terminal output and any Python tracebacks. Even before it crashed! Anything can help.
 - **Your hardware:** Include your GPU model and available memory.
 - **Your software:** Include your Python version, operating system, and relevant dependency versions.
 - **Configuration:** Include the relevant configuration settings.
