@@ -270,7 +270,7 @@ This is the part of the application that handles the actual conversation, using 
 
 ```json
 "llm": {
-    "model": "Llama-3.2-1B-Instruct-NEO-SI-FI-IQ2_M-imat.gguf",
+    "model": "model.gguf",
     "n_gpu_layers": -1,
     "low_vram": false,
     "n_ctx": 4096,
@@ -288,7 +288,7 @@ This is the part of the application that handles the actual conversation, using 
 Specifies which GGUF language model to load.
 
 ```json
-"model": "Llama-3.2-1B-Instruct-NEO-SI-FI-IQ2_M-imat.gguf"
+"model": "model.gguf"
 ```
 
 The model must be placed inside:
