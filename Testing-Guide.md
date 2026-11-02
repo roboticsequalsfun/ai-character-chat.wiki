@@ -186,7 +186,7 @@ Unlike the other AI core modules, `train.py` does not have a separate testing mo
 
 Instead, you run it when you actually want to train a TTS model.
 
-For information about configuring and starting a training session, see [[Running a Training Session]].
+For information about configuring and starting a training session, see [[Training a Voice Model]].
 
 For information about the available training settings, see [[XTTS Training Configuration]].
 
@@ -359,7 +359,7 @@ Here are some other useful guides:
 
 ### Troubleshooting
 
-- [[Debugging]]
+- [[Debugging Guide]]
 - [[Getting Started]]
 
 ### Configuration
