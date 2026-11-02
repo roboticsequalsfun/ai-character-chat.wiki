@@ -1,5 +1,5 @@
 
-# Creating a Character
+# Creating Characters
 
 Creating a character is pretty straightforward! There are four main things you'll need to set up:
 
