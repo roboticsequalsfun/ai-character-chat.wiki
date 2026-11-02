@@ -1,5 +1,5 @@
 
-# How to Choose the Right Llama GGUF Model
+# Choosing an LLM
 
 Choosing the right LLM (Large Language Model) is one of the most important parts of setting up AI Character Chat.
 
