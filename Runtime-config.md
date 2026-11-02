@@ -12,7 +12,7 @@ There are quite a few settings here, but don't worry! We'll go through each sect
 ## 1. Active Character
 
 ```json
-"active_character": "trump"
+"active_character": "character"
 ```
 
 ### `active_character`
