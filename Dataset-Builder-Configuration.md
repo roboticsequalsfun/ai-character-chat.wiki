@@ -1,5 +1,5 @@
 
-# Dataset Configuration
+# Dataset Builder Configuration
 
 The dataset builder uses `dataset_builder.json` to control how audio recordings are processed and converted into an LJSpeech-compatible dataset.
 
