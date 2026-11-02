@@ -1,5 +1,5 @@
 
-# How to Write a Good Character Prompt
+# Writing Character Prompts
 
 Writing a good character prompt is one of the most important parts of creating an AI character.
 
