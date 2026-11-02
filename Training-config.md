@@ -139,6 +139,8 @@ For example:
 
 If you change the selected speaker, make sure to update this setting as well.
 
+**Note:** I do want to combine the two so it makes it much less confusing. 
+
 ### `language`
 
 Specifies the language of the training dataset.
