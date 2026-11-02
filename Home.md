@@ -46,6 +46,7 @@ Running into problems? These guides can help you identify and fix issues.
 - [[Testing Guide]] - Learn how to test individual modules to narrow down the source of a problem.
 
 ## Under the Hood
+**A quick disclaimer:** Documentation for the project's internals is currently on hold. I'm a solo developer, and I'd rather spend my time working on the project than writing about how I made it. I'll get around to documenting everything eventually. Probably. Maybe. We'll see.
 
 Want to know how everything works behind the scenes? These guides explain the project's internal components and how they fit together.
 
