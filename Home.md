@@ -38,6 +38,13 @@ Guides covering the different configuration files used throughout the project.
 - [[Training config]] - Configure TTS training settings.
 - [[Runtime config]] - Configure the application and character runtime settings.
 
+## Troubleshooting
+
+Running into problems? These guides can help you identify and fix issues.
+
+- [[Debugging]] - Learn how to investigate errors and figure out what's going wrong.
+- [[Testing]] - Learn how to test individual modules to narrow down the source of a problem.
+
 ## Project Breakdown
 
 Want to know how everything works under the hood? These guides explain the project's internal components and how they fit together.
