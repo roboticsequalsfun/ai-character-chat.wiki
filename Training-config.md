@@ -175,6 +175,8 @@ Increasing the number of epochs gives the model more opportunities to learn from
 
 Training for too long can cause overfitting, where the model becomes too specialized in the training data.
 
+**Tip:** I recommend keeping the epoch count below 100. In my experience, somewhere between 20 and 60 epochs tends to produce good results.
+
 ### `batch_size`
 
 Determines how many training samples are processed together in a single batch.
