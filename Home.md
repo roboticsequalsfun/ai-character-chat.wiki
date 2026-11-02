@@ -42,11 +42,11 @@ Guides covering the different configuration files used throughout the project.
 
 Want to know how everything works under the hood? These guides explain the project's internal components and how they fit together.
 
-- [[Project structure]] - An overview of the project's directory structure.
+- [[Project structure]] - An overview of the project's structure, and how it works.
 - [[Interactive chat breakdown]] - How the interactive character chat works.
 - [[Training breakdown]] - How the TTS training pipeline works.
 - [[Shared breakdown]] - An overview of shared components and utilities.
-- [[Dataset builder breakdown]] - How the dataset builder processes audio.
+- [[Dataset builder breakdown]] - How the dataset builder works.
 - [[How to help]] - Learn how you can contribute to the project.
 
 ---
