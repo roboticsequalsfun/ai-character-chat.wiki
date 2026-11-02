@@ -254,8 +254,6 @@ The dataset builder normalizes the audio to the specified target level.
 
 This helps maintain consistent audio volume throughout the processing pipeline.
 
-**Note:** This setting isn't exclusive to speaker diarization. It applies to audio processing more generally, so it may be moved outside the `diarization` section in a future update.
-
 ---
 
 ## Recommended Configuration
@@ -265,6 +263,7 @@ If you're just getting started, the default configuration is a good starting poi
 ```json
 {
     "name": "character",
+    "audio_file": "input.wav",
     "cache_run": true,
     "clean_audio": true,
 
@@ -286,7 +285,6 @@ If you're just getting started, the default configuration is a good starting poi
         "device": "cuda",
         "batch_size": 8,
         "compute_type": "float16",
-        "audio_file": "Trump_WEF_2018.wav",
         "target_level": -20.0
     }
 }
