@@ -3,37 +3,25 @@
 
 Welcome to the testing guide!
 
-AI Character Chat is designed so that individual modules can be tested independently of the main application. This makes it much easier to identify problems, experiment with different settings, and make sure everything is working as expected.
+AI Character Chat is designed so that individual modules can be tested independently of the main application. This makes it easier to identify problems, experiment with different settings, and verify that specific components are working correctly.
 
 Both the AI core and the dataset builder have testing modes that allow you to run individual components manually.
 
-**Important:** Testing individual modules is different from running the entire application. These tests are intended to help you isolate problems and verify that specific components work correctly.
+**Important:** These tests are intended for development and troubleshooting. You don't need to run them during normal use of the application.
 
 ---
 
 ## 1. AI Core Testing
 
-The AI core consists of several independent modules that can be tested manually.
+The AI core has several modules that can be tested independently:
 
-The following modules have testing modes:
-
-- `tts.py` - Tests text-to-speech synthesis.
-- `llm.py` - Tests language model responses.
 - `recorder.py` - Tests microphone recording.
 - `player.py` - Tests audio playback.
+- `llm.py` - Tests language model responses.
 - `stt.py` - Tests speech-to-text transcription.
+- `tts.py` - Tests text-to-speech synthesis.
 
-### Running a Test
-
-To test an individual module, navigate to its location in the project and execute the Python file directly.
-
-For example:
-
-```bash
-python path/to/module.py
-```
-
-Make sure you're running the command from the project directory with your virtual environment activated.
+All of these modules can be executed using Python's `-m` flag.
 
 ### Testing the Recorder
 
@@ -42,10 +30,10 @@ The recorder test allows you to check whether your microphone is working correct
 Run:
 
 ```bash
-python path/to/recorder.py
+python -m character_chat.ai_core.audio.recorder
 ```
 
-The recorder loads its settings from `app.json` and starts listening.
+The module loads its settings from `app.json` and starts listening.
 
 It saves the resulting recording to:
 
@@ -67,7 +55,7 @@ The player test allows you to play audio files from the input audio directory.
 Run:
 
 ```bash
-python path/to/player.py
+python -m character_chat.ai_core.audio.player
 ```
 
 You'll be prompted to enter the name of an audio file.
@@ -97,7 +85,7 @@ The LLM test allows you to interact directly with your configured language model
 Run:
 
 ```bash
-python path/to/llm.py
+python -m character_chat.ai_core.llm.llm
 ```
 
 The module loads the model using the testing configuration.
@@ -128,7 +116,7 @@ The TTS test allows you to generate speech directly from text using a trained vo
 Run:
 
 ```bash
-python path/to/tts.py
+python -m character_chat.ai_core.tts.tts
 ```
 
 The script accepts several optional command-line arguments:
@@ -167,7 +155,7 @@ The STT test allows you to transcribe existing audio files using your configured
 Run:
 
 ```bash
-python path/to/stt.py
+python -m character_chat.ai_core.stt.stt
 ```
 
 The module loads the model specified by the `stt.model` setting in `app.json`.
@@ -208,7 +196,7 @@ For information about the available training settings, see [[XTTS Training Confi
 
 The dataset builder also allows you to test its individual modules independently.
 
-However, there is one important difference compared to the AI core.
+However, there's one important difference compared to the AI core.
 
 **The dataset builder modules depend on the output of previous modules.**
 
@@ -216,15 +204,13 @@ This means you cannot simply run them in any order.
 
 The correct execution order is:
 
-<escape>1.</escape> `speaker_separator.py`
+1. Speaker separator.
+2. Audio chunker.
+3. Dataset builder.
 
-<escape>2.</escape> `audio_chunker.py`
+Each module processes the output of the previous module.
 
-<escape>3.</escape> `dataset_builder.py`
-
-Each module processes the output of the previous one.
-
-**Important:** You must run the previous module successfully before attempting to test the next one. Otherwise, the required input files may not exist.
+**Important:** You must successfully run the previous module before attempting to test the next one. Otherwise, the required input files may not exist.
 
 ### Testing the Speaker Separator
 
@@ -235,7 +221,7 @@ It handles speaker diarization and audio cleaning.
 Run:
 
 ```bash
-python path/to/speaker_separator.py
+python -m character_chat.dataset_builder.speaker_separator
 ```
 
 You'll be prompted to enter the name of an audio file:
@@ -269,7 +255,7 @@ It takes the output from the speaker separator and splits the audio into smaller
 Run:
 
 ```bash
-python path/to/audio_chunker.py
+python -m character_chat.dataset_builder.audio_chunker
 ```
 
 The module loads its settings from `dataset_builder.json`.
@@ -297,7 +283,7 @@ It takes the processed audio chunks and packages them into an LJSpeech-compatibl
 Run:
 
 ```bash
-python path/to/dataset_builder.py
+python -m character_chat.dataset_builder.data_pipeline
 ```
 
 The module loads the dataset name and cache settings from `dataset_builder.json`.
@@ -305,8 +291,6 @@ The module loads the dataset name and cache settings from `dataset_builder.json`
 It then generates the dataset using the output of the previous stages.
 
 The resulting dataset can be used for XTTS training.
-
-For more information about the dataset generation process, see [[Creating a Dataset]] and [[Dataset Builder Breakdown]].
 
 ---
 
