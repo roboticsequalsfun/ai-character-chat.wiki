@@ -16,6 +16,7 @@ These settings control the overall dataset generation process.
 ```json
 {
     "name": "character",
+    "audio_file": "input.wav",
     "cache_run": true,
     "clean_audio": true
 }
@@ -36,6 +37,20 @@ This will create a dataset named `character`.
 You can use this to create separate datasets for different characters or speakers.
 
 **Tip:** It's generally a good idea to name your dataset after the character whose voice you're training.
+
+### `audio_file`
+
+Specifies the source audio recording that the dataset builder should process.
+
+For example:
+
+```json
+"audio_file": "input.wav"
+```
+
+This tells the dataset builder which recording to use.
+
+Make sure the file exists in the expected location and that the filename matches exactly.
 
 ### `cache_run`
 
@@ -175,7 +190,6 @@ The diarization section contains settings related to identifying and processing 
     "device": "cuda",
     "batch_size": 8,
     "compute_type": "float16",
-    "audio_file": "Trump_WEF_2018.wav",
     "target_level": -20.0
 }
 ```
@@ -225,20 +239,6 @@ The default value uses 16-bit floating-point precision.
 This can help reduce GPU memory usage compared to full 32-bit floating-point precision.
 
 **Tip:** Unless you have a specific reason to change it, leaving this at `"float16"` is recommended.
-
-### `audio_file`
-
-Specifies the source audio recording that the dataset builder should process.
-
-For example:
-
-```json
-"audio_file": "Trump_WEF_2018.wav"
-```
-
-This tells the dataset builder which recording to use.
-
-Make sure the file exists in the expected location and that the filename matches exactly.
 
 ### `target_level`
 
