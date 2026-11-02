@@ -129,7 +129,7 @@ You can find GGUF models on:
 
 [Hugging Face](https://huggingface.co/)
 
-If you're unsure which model to choose, check out [[How to choose the right Llama GGUF model]].
+If you're unsure which model to choose, check out [[Choosing an LLM]].
 
 Once you've downloaded a model, place it inside:
 
@@ -170,7 +170,7 @@ For now, the two most important settings are:
 - **`active_character`:** The character you want to load.
 - **`llm.model`:** The filename of your downloaded GGUF model.
 
-You can learn more about the available settings in [[Runtime config]].
+You can learn more about the available settings in [[Runtime Configuration]].
 
 ### dataset_builder.json
 
@@ -178,18 +178,19 @@ This file controls the dataset builder.
 
 It contains settings for audio processing, speaker diarization, and dataset generation.
 
-You can learn more about the available settings in [[Dataset config]].
+You can learn more about the available settings in [[Dataset Builder Configuration]].
 
 The dataset builder takes an audio recording, identifies the different speakers, processes the audio, and generates a dataset in LJSpeech format.
+
 You can provide a recording containing multiple speakers. The pipeline will handle speaker diarization and generate the dataset for the selected speaker.
 
 **One important thing:** The `name` parameter determines the name of the dataset being created. The pipeline allows you to create a separate dataset for each character.
 
 You can find more information in:
 
-- [[Dataset config]]
-- [[Creating a dataset]]
-- [[Dataset builder breakdown]]
+- [[Dataset Builder Configuration]]
+- [[Creating a Dataset]]
+- [[Dataset Builder Breakdown]]
 
 ### tts_training.json
 
@@ -231,9 +232,9 @@ The training script also downloads the necessary files for you, so you don't nee
 
 For more information, see:
 
-- [[Training config]]
-- [[Running a training session]]
-- [[Training breakdown]]
+- [[XTTS Training Configuration]]
+- [[Training a Voice Model]]
+- [[Training Pipeline Breakdown]]
 
 ---
 
@@ -282,11 +283,11 @@ trump.txt
 
 Write a description of who your character is, their personality, interests, and background.
 
-For more detailed advice, check out [[How to write a good prompt]].
+For more detailed advice, check out [[Writing Character Prompts]].
 
 Once you've created the prompt, make sure the `"character_prompt"` parameter in your character JSON points to the correct filename.
 
-For a complete guide, see [[Creating a character]].
+For a complete guide, see [[Creating Characters]].
 
 ---
 
@@ -337,7 +338,7 @@ It will also create the necessary LJSpeech dataset structure for you.
 
 You don't need to manually organize the generated audio files!
 
-For more information, see [[Creating a dataset]] and [[Dataset builder breakdown]].
+For more information, see [[Creating a Dataset]] and [[Dataset Builder Breakdown]].
 
 ---
 
@@ -393,7 +394,7 @@ Don't automatically assume that the file is called `best_model.pth`. Use the che
 
 You'll need this checkpoint later when configuring your character JSON.
 
-For a more detailed guide, see [[Running a training session]].
+For a more detailed guide, see [[Training a Voice Model]].
 
 ---
 
@@ -487,25 +488,25 @@ Now that you've got everything running, here are some pages worth checking out:
 
 ### Creating Better Characters
 
-- [[Creating a character]]
-- [[How to write a good prompt]]
-- [[How to choose the right Llama GGUF model]]
+- [[Creating Characters]]
+- [[Writing Character Prompts]]
+- [[Choosing an LLM]]
 
 ### Training Better Voices
 
-- [[Creating a dataset]]
-- [[Running a training session]]
+- [[Creating a Dataset]]
+- [[Training a Voice Model]]
 
 ### Understanding the Project
 
-- [[Interactive chat breakdown]]
-- [[Training breakdown]]
-- [[Project structure]]
+- [[Interactive Chat Breakdown]]
+- [[Training Pipeline Breakdown]]
+- [[Project Structure]]
 
 ### Configuration
 
-- [[Dataset config]]
-- [[Training config]]
-- [[Runtime config]]
+- [[Dataset Builder Configuration]]
+- [[XTTS Training Configuration]]
+- [[Runtime Configuration]]
 
 Happy chatting!
