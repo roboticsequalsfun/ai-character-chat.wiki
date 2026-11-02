@@ -1,5 +1,5 @@
 
-# Running a Training Session
+# Training a Voice Model
 
 Welcome to the TTS training guide!
 
