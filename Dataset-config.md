@@ -40,7 +40,7 @@ You can use this to create separate datasets for different characters or speaker
 
 ### `audio_file`
 
-Specifies the source audio recording that the dataset builder should process.
+Specifies the source audio recording that the dataset builder should process. It is a relative path in data/raw/audio
 
 For example:
 
@@ -50,7 +50,7 @@ For example:
 
 This tells the dataset builder which recording to use.
 
-Make sure the file exists in the expected location and that the filename matches exactly.
+Make sure the file exists in data/raw/audio and that the filename matches exactly.
 
 ### `cache_run`
 
